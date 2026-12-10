@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0056-merge-intervals) |
 | [0064-minimum-path-sum](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0073-set-matrix-zeroes) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0128-longest-consecutive-sequence) |
 ## Dynamic Programming
 |  |
