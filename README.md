@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0074-search-a-2d-matrix) |
 | [0096-unique-binary-search-trees](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0096-unique-binary-search-trees) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0450-delete-node-in-a-bst) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0074-search-a-2d-matrix) |
 ## Depth-First Search
 |  |
 | ------- |
