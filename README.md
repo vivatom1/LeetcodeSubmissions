@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0128-longest-consecutive-sequence) |
 | [0137-single-number-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0152-maximum-product-subarray) |
 ## Backtracking
 |  |
 | ------- |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
+| [0152-maximum-product-subarray](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0152-maximum-product-subarray) |
 ## Newton's Method
 |  |
 | ------- |
