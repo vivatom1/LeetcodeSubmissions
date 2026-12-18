@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0088-merge-sorted-array) |
 | [0143-reorder-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0151-reverse-words-in-a-string) |
 ## Linked List
 |  |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0143-reorder-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0206-reverse-linked-list) |
 ## Sorting
 |  |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 ## Stack
 |  |
 | ------- |
@@ -208,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 ## Quicksort
 |  |
 | ------- |
@@ -257,4 +261,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
