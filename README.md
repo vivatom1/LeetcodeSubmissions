@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0151-reverse-words-in-a-string) |
+| [0160-intersection-of-two-linked-lists](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0160-intersection-of-two-linked-lists) |
 ## Linked List
 |  |
 | ------- |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0143-reorder-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0206-reverse-linked-list) |
 ## Sorting
 |  |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
+| [0160-intersection-of-two-linked-lists](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0160-intersection-of-two-linked-lists) |
 ## Dynamic Programming
 |  |
 | ------- |
