@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0096-unique-binary-search-trees) |
+| [0168-excel-sheet-column-title](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 ## String
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0165-compare-version-numbers) |
+| [0168-excel-sheet-column-title](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0168-excel-sheet-column-title) |
 ## Simulation
 |  |
 | ------- |
