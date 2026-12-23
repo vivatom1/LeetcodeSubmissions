@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 ## String
 |  |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0189-rotate-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0165-compare-version-numbers](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0189-rotate-array) |
 ## Linked List
 |  |
 | ------- |
