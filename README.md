@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0171-excel-sheet-column-number) |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
 ## Simulation
 |  |
 | ------- |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0137-single-number-ii) |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 ## Recursion
 |  |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -309,4 +312,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0183-customers-who-never-order) |
 | [0184-department-highest-salary](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0184-department-highest-salary) |
+## Sliding Window
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
