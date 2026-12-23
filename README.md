@@ -174,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
+| [0191-number-of-1-bits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 ## Recursion
 |  |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
+| [0191-number-of-1-bits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0191-number-of-1-bits) |
 ## Quicksort
 |  |
 | ------- |
