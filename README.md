@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 | [0292-nim-game](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0342-power-of-four) |
+| [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
 ## String
 |  |
 | ------- |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0152-maximum-product-subarray) |
+| [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
 ## Newton's Method
 |  |
 | ------- |
