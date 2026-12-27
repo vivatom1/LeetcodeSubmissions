@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0219-contains-duplicate-ii) |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Backtracking
 |  |
 | ------- |
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0164-maximum-gap) |
 | [0217-contains-duplicate](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Stack
 |  |
 | ------- |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0191-number-of-1-bits) |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Quicksort
 |  |
 | ------- |
@@ -276,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
 | [0217-contains-duplicate](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0219-contains-duplicate-ii) |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -317,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0164-maximum-gap) |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 ## Radix Sort
 |  |
 | ------- |
@@ -377,4 +382,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0292-nim-game) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
+## Counting
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
