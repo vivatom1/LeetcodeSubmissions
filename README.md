@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
