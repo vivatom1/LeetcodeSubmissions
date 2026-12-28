@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0258-add-digits) |
 ## Tree
 |  |
 | ------- |
@@ -416,4 +418,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
