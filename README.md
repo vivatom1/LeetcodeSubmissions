@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
 | [0344-reverse-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0520-detect-capital](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0520-detect-capital) |
 ## Simulation
 |  |
 | ------- |
