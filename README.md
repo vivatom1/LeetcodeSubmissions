@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0171-excel-sheet-column-number) |
 | [0187-repeated-dna-sequences](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0187-repeated-dna-sequences) |
+| [0257-binary-tree-paths](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0520-detect-capital](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0520-detect-capital) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0226-invert-binary-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0257-binary-tree-paths) |
 | [0450-delete-node-in-a-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Binary Search Tree
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0226-invert-binary-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0257-binary-tree-paths) |
 | [0450-delete-node-in-a-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Array
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0089-gray-code) |
 | [0113-path-sum-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0113-path-sum-ii) |
+| [0257-binary-tree-paths](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0257-binary-tree-paths) |
 ## Matrix
 |  |
 | ------- |
@@ -173,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0226-invert-binary-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0257-binary-tree-paths) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Breadth-First Search
 |  |
