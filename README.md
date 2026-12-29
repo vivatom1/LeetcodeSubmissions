@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0263-ugly-number) |
+| [0279-perfect-squares](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0279-perfect-squares) |
 | [0292-nim-game](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0226-invert-binary-tree](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0279-perfect-squares) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Bit Manipulation
 |  |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0152-maximum-product-subarray) |
+| [0279-perfect-squares](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
 ## Newton's Method
 |  |
@@ -423,4 +426,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0258-add-digits) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
