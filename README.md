@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0342-power-of-four) |
 | [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
+| [0367-valid-perfect-square](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0367-valid-perfect-square) |
 ## String
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0367-valid-perfect-square) |
 | [0450-delete-node-in-a-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## Binary Tree
