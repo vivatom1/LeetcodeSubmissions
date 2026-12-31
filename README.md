@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0389-find-the-difference) |
 | [0520-detect-capital](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0521-longest-uncommon-subsequence-i) |
 ## Simulation
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0389-find-the-difference) |
 ## Recursion
 |  |
 | ------- |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0389-find-the-difference) |
 ## Stack
 |  |
 | ------- |
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0389-find-the-difference) |
 ## Dynamic Programming
 |  |
 | ------- |
