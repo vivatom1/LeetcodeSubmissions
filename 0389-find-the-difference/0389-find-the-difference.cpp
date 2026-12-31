@@ -12,6 +12,6 @@ public:
             }
             
         }
-       return '0';
+       return t[len2-1];
     }
 };
