@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0520-detect-capital) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0521-longest-uncommon-subsequence-i) |
 ## Simulation
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0392-is-subsequence) |
 ## Linked List
 |  |
 | ------- |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0152-maximum-product-subarray) |
 | [0279-perfect-squares](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0343-integer-break) |
+| [0392-is-subsequence](https://github.com/vivatom1/LeetcodeSubmissions/tree/master/0392-is-subsequence) |
 ## Newton's Method
 |  |
 | ------- |
